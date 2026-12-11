@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # Loading data set
-df = pd.read_csv('ecom_purchase_data.csv')
+df = pd.read_csv('data/ecom_purchase_data.csv')
 
 # Removing Customer ID column
 df = df.drop(columns=['Customer_ID'])
